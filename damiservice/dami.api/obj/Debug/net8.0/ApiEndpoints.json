@@ -1,0 +1,22 @@
+[
+  {
+    "ContainingType": "Dami.RestApi.Controllers.CustomersController",
+    "Method": "GetTop5",
+    "RelativePath": "api/Customers/top5",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "damirest.api.Controllers.SoapTestController",
+    "Method": "GetProductsFromSoap",
+    "RelativePath": "api/soaptest/products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

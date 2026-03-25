@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\models\\datarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\models\\datarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\services\\dynamicdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\services\\dynamicdataservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\models\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\models\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\controllers\\definitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\controllers\\definitioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\data\\datadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\data\\datadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\controllers\\operationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\controllers\\operationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\models\\schedulemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\models\\schedulemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\models\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\models\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\models\\operatinrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\models\\operatinrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|c:\\users\\boyraz\\desktop\\servisproje\\webservice\\webservice\\webservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7EC1499C-A850-4461-BA31-1C895D936715}|WebService\\WebService.csproj|solutionrelative:webservice\\webservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 20,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Data\\DataDbContext.cs",
+              "RelativeDocumentMoniker": "WebService\\Data\\DataDbContext.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Data\\DataDbContext.cs",
+              "RelativeToolTip": "WebService\\Data\\DataDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:25:21.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Program.cs",
+              "RelativeDocumentMoniker": "WebService\\Program.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Program.cs",
+              "RelativeToolTip": "WebService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:59:13.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebService\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebService\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:07:46.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OperationController.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\OperationController.cs",
+              "RelativeDocumentMoniker": "WebService\\Controllers\\OperationController.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\OperationController.cs",
+              "RelativeToolTip": "WebService\\Controllers\\OperationController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:37:32.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Definition.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\Definition.cs",
+              "RelativeDocumentMoniker": "WebService\\Models\\Definition.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\Definition.cs",
+              "RelativeToolTip": "WebService\\Models\\Definition.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:06:27.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataRequest.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\DataRequest.cs",
+              "RelativeDocumentMoniker": "WebService\\Models\\DataRequest.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\DataRequest.cs",
+              "RelativeToolTip": "WebService\\Models\\DataRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:27:53.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataController.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\DataController.cs",
+              "RelativeDocumentMoniker": "WebService\\Controllers\\DataController.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\DataController.cs",
+              "RelativeToolTip": "WebService\\Controllers\\DataController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:44:04.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DynamicDataService.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Services\\DynamicDataService.cs",
+              "RelativeDocumentMoniker": "WebService\\Services\\DynamicDataService.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Services\\DynamicDataService.cs",
+              "RelativeToolTip": "WebService\\Services\\DynamicDataService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:26:03.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DefinitionController.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\DefinitionController.cs",
+              "RelativeDocumentMoniker": "WebService\\Controllers\\DefinitionController.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Controllers\\DefinitionController.cs",
+              "RelativeToolTip": "WebService\\Controllers\\DefinitionController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv1YAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:11:07.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SCHEDULEMANAGER.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\SCHEDULEMANAGER.cs",
+              "RelativeDocumentMoniker": "WebService\\Models\\SCHEDULEMANAGER.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\SCHEDULEMANAGER.cs",
+              "RelativeToolTip": "WebService\\Models\\SCHEDULEMANAGER.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T14:20:05.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\Operation.cs",
+              "RelativeDocumentMoniker": "WebService\\Models\\Operation.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\Operation.cs",
+              "RelativeToolTip": "WebService\\Models\\Operation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:35:39.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OperatinRequest.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\OperatinRequest.cs",
+              "RelativeDocumentMoniker": "WebService\\Models\\OperatinRequest.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\Models\\OperatinRequest.cs",
+              "RelativeToolTip": "WebService\\Models\\OperatinRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:37:01.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebService.csproj",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\WebService.csproj",
+              "RelativeDocumentMoniker": "WebService\\WebService.csproj",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\WebService\\WebService\\WebService.csproj",
+              "RelativeToolTip": "WebService\\WebService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T13:21:42.134Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 100,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4189F544-719E-4A84-9609-3D610443F478}|damisoap(1)\\dummysoap(1).csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\damisoap(1)\\productsservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4189F544-719E-4A84-9609-3D610443F478}|damisoap(1)\\dummysoap(1).csproj|solutionrelative:damisoap(1)\\productsservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4189F544-719E-4A84-9609-3D610443F478}|damisoap(1)\\damisoap(1).csproj|C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap(1)\\productsservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4189F544-719E-4A84-9609-3D610443F478}|damisoap(1)\\damisoap(1).csproj|solutionrelative:damisoap(1)\\productsservice.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.api\\controllers\\soaptestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|solutionrelative:dami.api\\controllers\\soaptestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|solutionrelative:dami.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.data\\models\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|solutionrelative:dami.data\\models\\definition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.api\\dami.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|solutionrelative:dami.api\\dami.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|solutionrelative:dami.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|solutionrelative:dami.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75E2F76-EE77-4EDE-B78F-B06BAC837C84}|dami.data\\dummy.data.csproj|solutionrelative:dami.data\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E75BB05-4ED7-4F78-80E5-610F125D5F75}|damisoap.service\\dummysoap.service.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\damisoap.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E75BB05-4ED7-4F78-80E5-610F125D5F75}|damisoap.service\\dummysoap.service.csproj|solutionrelative:damisoap.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|c:\\users\\boyraz\\desktop\\servisproje\\damiservice\\dami.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B638C8AF-BD66-4469-93F7-E6852721DCF5}|dami.api\\dummyrest.api.csproj|solutionrelative:dami.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 115,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsService.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap(1)\\ProductsService.asmx.cs",
+              "RelativeDocumentMoniker": "damisoap(1)\\ProductsService.asmx.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap(1)\\ProductsService.asmx.cs",
+              "RelativeToolTip": "damisoap(1)\\ProductsService.asmx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T15:00:56.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SoapTestController.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\Controllers\\SoapTestController.cs",
+              "RelativeDocumentMoniker": "dami.api\\Controllers\\SoapTestController.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\Controllers\\SoapTestController.cs",
+              "RelativeToolTip": "dami.api\\Controllers\\SoapTestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T19:03:00.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "dami.data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\AppDbContext.cs",
+              "RelativeToolTip": "dami.data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T17:08:00.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "dami.data\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Models\\Product.cs",
+              "RelativeToolTip": "dami.data\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:55:10.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "dami.api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\appsettings.Development.json",
+              "RelativeToolTip": "dami.api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T14:55:39.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Definition.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Models\\Definition.cs",
+              "RelativeDocumentMoniker": "dami.data\\Models\\Definition.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Models\\Definition.cs",
+              "RelativeToolTip": "dami.data\\Models\\Definition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T17:06:54.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap.service\\appsettings.json",
+              "RelativeDocumentMoniker": "damisoap.service\\appsettings.json",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap.service\\appsettings.json",
+              "RelativeToolTip": "damisoap.service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T14:55:56.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsService.asmx.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap(1)\\ProductsService.asmx.cs",
+              "RelativeDocumentMoniker": "damisoap(1)\\ProductsService.asmx.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\damisoap(1)\\ProductsService.asmx.cs",
+              "RelativeToolTip": "damisoap(1)\\ProductsService.asmx.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAQwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T15:33:37.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Class1.cs",
+              "RelativeDocumentMoniker": "dami.data\\Class1.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.data\\Class1.cs",
+              "RelativeToolTip": "dami.data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:55:15.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dami.api.http",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\dami.api.http",
+              "RelativeDocumentMoniker": "dami.api\\dami.api.http",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\dami.api.http",
+              "RelativeToolTip": "dami.api\\dami.api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-04T15:03:01.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "dami.api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\BOYRAZ\\Desktop\\servisproje\\damiservice\\dami.api\\WeatherForecast.cs",
+              "RelativeToolTip": "dami.api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T14:55:34.281Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 5,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

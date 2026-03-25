@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "GQ4d6ecKPzPTMrx3/y7fq58W6VnAH4kOmwJZWxRPYM0=",
+  "Source": "dummysoap.service",
+  "BasePath": "_content/dummysoap.service",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
